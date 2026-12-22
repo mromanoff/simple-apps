@@ -342,33 +342,6 @@ p:last-child {
   object-fit: cover;
 }
 
-.app-card-media--time {
-  aspect-ratio: 440 / 280;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  padding: 24px;
-  text-decoration: none;
-  color: #ffffff;
-  background: linear-gradient(155deg, #4f46e5 0%, #3730a3 100%);
-}
-
-.app-card-media--time img {
-  width: 72px;
-  height: 72px;
-  aspect-ratio: 1 / 1;
-  border-radius: 18px;
-  box-shadow: 0 10px 24px rgb(0 0 0 / 28%);
-}
-
-.app-card-media--time span {
-  font-size: 0.9375rem;
-  font-weight: 600;
-  color: rgb(255 255 255 / 92%);
-}
-
 .app-card-body {
   display: flex;
   flex-direction: column;
