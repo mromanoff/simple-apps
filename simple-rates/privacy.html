@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Simple Rates</title>
+    <meta
+      name="description"
+      content="Privacy policy for the Simple Rates — Currency Converter Chrome extension."
+    />
+    <link rel="icon" type="image/png" href="assets/icon-128.png" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body class="theme-rates">
+    <div class="wrap wrap--narrow">
+      <header class="site-header">
+        <a class="brand" href="./">
+          <img src="assets/icon-128.png" alt="" width="40" height="40" />
+          <span>Simple Rates</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="../">All Apps</a>
+          <a href="./">Overview</a>
+          <a href="https://github.com/mromanoff/simple-apps/issues">Support</a>
+        </nav>
+      </header>
+
+      <main class="card">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Effective December 21, 2026 · Published by Michael Romanoff</p>
+
+        <p class="lead">
+          Simple Rates — Currency Converter is a Chrome extension that converts world currencies
+          right from your browser toolbar. It collects <strong>no personal data</strong>, requires
+          no account, has no analytics, ads, or tracking, and does not request permission to read or
+          modify websites.
+        </p>
+
+        <h2>No personal data collected</h2>
+        <p>
+          Simple Rates does not collect, transmit, sell, or share any personally identifiable
+          information, browsing history, website content, financial accounts, or usage telemetry.
+          The developer does not operate a backend server and never receives any data from the
+          extension.
+        </p>
+
+        <h2>Anonymous exchange-rate requests</h2>
+        <ul>
+          <li>
+            <strong>Public exchange rates:</strong> To keep rates up to date, the extension sends
+            anonymous HTTPS requests to <a href="https://frankfurter.dev/">Frankfurter</a>
+            (<code>api.frankfurter.dev</code>) for latest and 30-day historical mid-market exchange
+            rates.
+          </li>
+          <li>
+            <strong>Automatic fallback:</strong> If Frankfurter is temporarily unreachable, the
+            extension automatically falls back to a public daily exchange-rate file hosted on
+            <a href="https://www.jsdelivr.com/">jsDelivr CDN</a> (<code>cdn.jsdelivr.net</code>).
+          </li>
+        </ul>
+        <p>
+          These requests fetch public currency tables only—your typed amounts, pinned currencies,
+          and personal preferences are never sent. As with any standard web request, the hosting
+          provider receives your IP address to deliver the HTTP response.
+        </p>
+
+        <h2>Right-click price conversion</h2>
+        <p>
+          When you highlight text on a webpage, right-click, and explicitly choose
+          <strong>Convert in Simple Rates</strong>, Chrome passes only that selected text to the
+          extension. The text is parsed strictly on your device to pre-fill the converter and is
+          automatically discarded within 60 seconds. Simple Rates never reads webpages in the
+          background and injects zero content scripts.
+        </p>
+
+        <h2>How data is stored (100% on-device)</h2>
+        <ul>
+          <li>
+            <strong>Local preferences &amp; cache:</strong> Your chosen base currency, pinned target
+            currencies, last entered amount, sparkline preference, and cached exchange rates are
+            saved locally on your device using <code>chrome.storage.local</code> (and transient
+            right-click selections use <code>chrome.storage.session</code>).
+          </li>
+          <li>
+            <strong>No off-device sync:</strong> Preferences stay strictly on your device and are
+            not transmitted to external servers.
+          </li>
+        </ul>
+
+        <h2>Optional external links in Settings</h2>
+        <p>
+          The Settings sheet includes optional user-clicked links (such as the Chrome Web Store
+          review page, a voluntary Buy Me a Coffee page, and the developer’s apps hub). Clicking
+          these links opens the external website in a new browser tab; Simple Rates does not track
+          clicks or collect payment information.
+        </p>
+
+        <h2>Data sharing and use restrictions</h2>
+        <ul>
+          <li>No user data is collected, sold, or shared with third parties.</li>
+          <li>
+            No cookies, no trackers, and no remotely hosted code are used. All icons and circular
+            currency flags are bundled inside the extension package.
+          </li>
+        </ul>
+
+        <h2>Data retention and deletion</h2>
+        <p>
+          All locally saved preferences and cached rates can be reset anytime in Settings and are
+          deleted immediately when you uninstall the extension from Chrome.
+        </p>
+
+        <h2>Changes to this policy</h2>
+        <p>
+          If this policy changes, the updated version will be published on this page with a new
+          effective date.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          Questions or privacy inquiries: email
+          <a href="mailto:zelcie@gmail.com">zelcie@gmail.com</a> or open an issue at
+          <a href="https://github.com/mromanoff/simple-apps/issues"
+            >github.com/mromanoff/simple-apps/issues</a
+          >.
+        </p>
+      </main>
+
+      <footer class="site-footer">
+        <span><a href="./">&larr; Back to Simple Rates</a></span>
+        <span>&copy; 2026 Michael Romanoff</span>
+      </footer>
+    </div>
+  </body>
+</html>

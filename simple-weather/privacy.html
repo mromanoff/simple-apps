@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Simple Weather</title>
+    <meta
+      name="description"
+      content="Privacy policy for the Simple Weather Chrome extension."
+    />
+    <link rel="icon" type="image/png" href="assets/icon-128.png" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body class="theme-weather">
+    <div class="wrap wrap--narrow">
+      <header class="site-header">
+        <a class="brand" href="./">
+          <img src="assets/icon-128.png" alt="" width="40" height="40" />
+          <span>Simple Weather</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="../">All Apps</a>
+          <a href="./">Overview</a>
+          <a href="https://github.com/mromanoff/simple-apps/issues">Support</a>
+        </nav>
+      </header>
+
+      <main class="card">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Effective December 20, 2026 · Published by Michael Romanoff</p>
+
+        <p class="lead">
+          Simple Weather is a Chrome extension that shows the current weather for one city you
+          choose. It has no account, no analytics, no advertising, and no tracking, and it does not
+          run on web pages or read your browsing activity.
+        </p>
+
+        <h2>What data is collected and sent</h2>
+        <ul>
+          <li>
+            <strong>Weather for your chosen city:</strong> To fetch current weather, the extension
+            sends the latitude and longitude of your selected city to
+            <a href="https://open-meteo.com/">Open-Meteo</a> (<code>api.open-meteo.com</code>).
+            Open-Meteo also receives your IP address as part of the standard network request. Review
+            <a href="https://open-meteo.com/en/terms">Open-Meteo’s terms and privacy details</a>.
+          </li>
+          <li>
+            <strong>City search:</strong> Text you type in the city search box is sent to
+            Open-Meteo’s geocoding service (<code>geocoding-api.open-meteo.com</code>) to find
+            matching cities.
+          </li>
+          <li>
+            <strong>Use my location (on demand only):</strong> Only when you press
+            <strong>Use my location</strong>, the extension requests your current coordinates from
+            your browser. Those coordinates are sent to
+            <a href="https://www.bigdatacloud.com">BigDataCloud</a>’s client-side reverse-geocoding
+            service (<code>api.bigdatacloud.net</code>) to look up a city name, and then to
+            Open-Meteo for the weather. BigDataCloud also receives your IP address and, per its
+            documentation, observes the IP address together with the coordinates to improve its
+            IP-geolocation data. Read
+            <a href="https://www.bigdatacloud.com/privacy-policy">BigDataCloud’s privacy policy</a>
+            for details.
+          </li>
+        </ul>
+        <p>
+          The extension reads your current location <strong>only</strong> when you press
+          <strong>Use my location</strong>. It never reads your location in the background or at
+          browser startup.
+        </p>
+
+        <h2>How data is stored</h2>
+        <ul>
+          <li>
+            <strong>Synced preferences:</strong> Your chosen city and temperature unit (°C or °F)
+            are saved in Chrome’s synced extension storage (<code>chrome.storage.sync</code>). If
+            Chrome Sync is enabled, Chrome transmits these preferences to Google’s servers so they
+            stay in sync across your signed-in browsers.
+          </li>
+          <li>
+            <strong>Local weather cache:</strong> The most recent weather response is cached locally
+            on your device (<code>chrome.storage.local</code>) for up to 15 minutes so the popup
+            opens quickly.
+          </li>
+        </ul>
+        <p>
+          No other data is stored. The developer does not operate a backend server and receives no
+          user data.
+        </p>
+
+        <h2>Data sharing and use restrictions</h2>
+        <ul>
+          <li>User data is never sold to third parties.</li>
+          <li>
+            User data is never shared with third parties beyond Open-Meteo and BigDataCloud as
+            described above, solely to provide the weather feature.
+          </li>
+          <li>
+            User data is never used for advertising, profiling, creditworthiness, lending, or any
+            purpose unrelated to showing you the weather.
+          </li>
+          <li>
+            No cookies, no trackers, and no remotely hosted code are used. All icons and fonts are
+            bundled inside the extension.
+          </li>
+        </ul>
+
+        <h2>Data retention and deletion</h2>
+        <ul>
+          <li>
+            <strong>Local cache:</strong> Refreshed automatically after 15 minutes and removed
+            immediately when you uninstall the extension.
+          </li>
+          <li>
+            <strong>Synced settings:</strong> Kept until you pick another city or unit in Settings,
+            uninstall the extension, or clear extension sync data at
+            <code>chrome://settings/syncSetup/advanced</code>.
+          </li>
+          <li>
+            <strong>Third-party services:</strong> Any request logs handled by Open-Meteo or
+            BigDataCloud are governed by their respective policies. BigDataCloud’s public
+            documentation does not specify how long IP addresses or coordinates are retained.
+          </li>
+        </ul>
+
+        <h2>Changes to this policy</h2>
+        <p>
+          If this policy changes, the updated version will be published on this page with a new
+          effective date.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          Questions or privacy inquiries: email
+          <a href="mailto:zelcie@gmail.com">zelcie@gmail.com</a> or open an issue at
+          <a href="https://github.com/mromanoff/simple-apps/issues"
+            >github.com/mromanoff/simple-apps/issues</a
+          >.
+        </p>
+      </main>
+
+      <footer class="site-footer">
+        <span><a href="./">&larr; Back to Simple Weather</a></span>
+        <span>&copy; 2026 Michael Romanoff</span>
+      </footer>
+    </div>
+  </body>
+</html>

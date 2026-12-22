@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Weather — Chrome Extension by Michael Romanoff</title>
+    <meta
+      name="description"
+      content="Check current weather for your city at a glance: temperature, conditions, wind, and more. No account, no ads, no tracking."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Simple Weather — Chrome Extension" />
+    <meta
+      property="og:description"
+      content="Check current weather for your city at a glance: temperature, conditions, wind, and more. No account, no ads, no tracking."
+    />
+    <meta
+      property="og:image"
+      content="https://mromanoff.github.io/simple-apps/simple-weather/assets/marquee.png"
+    />
+    <meta property="og:url" content="https://mromanoff.github.io/simple-apps/simple-weather/" />
+    <link rel="icon" type="image/png" href="assets/icon-128.png" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body class="theme-weather">
+    <div class="wrap">
+      <header class="site-header">
+        <a class="brand" href="./">
+          <img src="assets/icon-128.png" alt="" width="40" height="40" />
+          <span>Simple Weather</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="../">&larr; All Apps</a>
+          <a href="#screenshots">Screenshots</a>
+          <a href="#how-to-install">How to Find It</a>
+          <a href="#behind-the-build">Behind the Build</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="https://github.com/mromanoff/simple-apps/issues">Support</a>
+        </nav>
+      </header>
+
+      <main class="stack">
+        <section class="card hero">
+          <span class="badge">Chrome Extension · Manifest V3 · Free &amp; Private</span>
+          <div>
+            <h1>Your city’s weather, in two seconds.</h1>
+            <p class="lead">
+              Simple Weather is a Chrome toolbar popup designed to answer one everyday question—what’s
+              the weather like outside?—without accounts, ads, clutter, or tracking.
+            </p>
+          </div>
+
+          <div class="hero-banner">
+            <img
+              src="assets/marquee.png"
+              alt="Simple Weather Chrome extension showing daytime and nighttime weather for Las Vegas, Nevada, United States in Fahrenheit"
+              width="1400"
+              height="560"
+            />
+          </div>
+
+          <div class="actions">
+            <a
+              class="button button--primary"
+              href="https://chromewebstore.google.com/detail/simple-weather/khbkgchpkbiecdafoacnkbdomjfgekdo"
+              target="_blank"
+              rel="noopener"
+              >Add to Chrome</a
+            >
+            <a class="button" href="privacy.html">Privacy Policy</a>
+            <a class="button" href="https://github.com/mromanoff/simple-apps/issues">
+              Report an Issue
+            </a>
+          </div>
+        </section>
+
+        <section id="screenshots" class="card">
+          <h2>Screenshots</h2>
+          <p>
+            Atmospheric skies, luminous weather icons, and sculpted glass cards adapt automatically
+            to your chosen city’s daylight. Click any image to view full size.
+          </p>
+
+          <div class="gallery">
+            <figure class="shot">
+              <a href="assets/screenshots/weather-day.png" target="_blank" rel="noopener">
+                <img
+                  src="assets/screenshots/weather-day.png"
+                  alt="Simple Weather daytime popup showing 72 degrees Fahrenheit and partly cloudy conditions in Las Vegas, Nevada"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>Daytime glance:</strong> Current temperature, daily low/high, wind
+                direction, humidity, pressure, visibility, sunrise, and sunset.
+              </figcaption>
+            </figure>
+
+            <figure class="shot">
+              <a href="assets/screenshots/weather-night.png" target="_blank" rel="noopener">
+                <img
+                  src="assets/screenshots/weather-night.png"
+                  alt="Simple Weather nighttime popup showing 56 degrees Fahrenheit and clear night sky in Las Vegas, Nevada"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>Automatic night mode:</strong> Sky backdrop and weather icons follow your
+                city’s local daylight automatically.
+              </figcaption>
+            </figure>
+
+            <figure class="shot">
+              <a href="assets/screenshots/settings.png" target="_blank" rel="noopener">
+                <img
+                  src="assets/screenshots/settings.png"
+                  alt="Simple Weather settings screen with Celsius/Fahrenheit switch, city search box, and Use my location button"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>Focused settings:</strong> Switch between °C and °F, search any city, or
+                update via your current location. Synced across Chrome.
+              </figcaption>
+            </figure>
+
+            <figure class="shot">
+              <a href="assets/screenshots/welcome.png" target="_blank" rel="noopener">
+                <img
+                  src="assets/screenshots/welcome.png"
+                  alt="Simple Weather first-run welcome screen asking the user to choose a city or press Use my location"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>Zero-setup onboarding:</strong> Pick a city once on first open—nothing is
+                fetched or read until you ask.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="how-to-install" class="card">
+          <h2>Where to Find It &amp; How to Use It</h2>
+          <p>
+            Install directly from the
+            <a
+              href="https://chromewebstore.google.com/detail/simple-weather/khbkgchpkbiecdafoacnkbdomjfgekdo"
+              target="_blank"
+              rel="noopener"
+              >Chrome Web Store listing for Simple Weather</a
+            >
+            (listed under <strong>News &amp; Weather</strong> by <strong>Michael Romanoff</strong>).
+          </p>
+
+          <div class="steps-grid">
+            <div class="step">
+              <span class="step-num" aria-hidden="true">1</span>
+              <h3>Install in Chrome</h3>
+              <p>
+                Open the
+                <a
+                  href="https://chromewebstore.google.com/detail/simple-weather/khbkgchpkbiecdafoacnkbdomjfgekdo"
+                  target="_blank"
+                  rel="noopener"
+                  >Simple Weather store page</a
+                >
+                and click <strong>Add to Chrome</strong>. Pin it to your toolbar for one-click
+                access.
+              </p>
+            </div>
+            <div class="step">
+              <span class="step-num" aria-hidden="true">2</span>
+              <h3>Choose your city</h3>
+              <p>
+                On first open, search for any city by name or press
+                <strong>Use my location</strong>. Temperature units default automatically to your
+                region.
+              </p>
+            </div>
+            <div class="step">
+              <span class="step-num" aria-hidden="true">3</span>
+              <h3>Glance &amp; go</h3>
+              <p>
+                Click the toolbar icon anytime for current conditions. Tap the
+                <strong>Updated</strong> pill to refresh immediately or open Settings to switch
+                cities.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Private by Design</h2>
+          <p>
+            Simple Weather has no account, no analytics, no ads, and no tracking. It never runs on
+            web pages, never reads your browsing history, and reads your current location
+            <strong>only</strong> when you press <strong>Use my location</strong>.
+          </p>
+          <p>
+            Read the full <a href="privacy.html">Privacy Policy</a> for complete details on data
+            handling, Chrome Sync storage, and third-party weather services.
+          </p>
+        </section>
+
+        <section id="behind-the-build" class="card">
+          <h2>Behind the Build</h2>
+          <p>
+            Designed and engineered by <strong>Michael Romanoff</strong> as a focused 2026 rewrite
+            of an earlier Chrome extension—prioritizing speed, visual craft, accessibility, and
+            minimal permissions. The source repository is private; happy to share an architecture
+            walkthrough on request via <a href="mailto:zelcie@gmail.com">zelcie@gmail.com</a>.
+          </p>
+
+          <div class="highlights-grid">
+            <div class="highlight">
+              <h3>Lean Manifest V3 Architecture</h3>
+              <p>
+                Popup-only design with no idle background service worker, zero host permissions, and
+                only two manifest permissions (<code>storage</code> and <code>geolocation</code>).
+              </p>
+            </div>
+            <div class="highlight">
+              <h3>Zero-Key, Zero-Server Stack</h3>
+              <p>
+                Direct CORS calls to Open-Meteo and BigDataCloud with 15-minute local caching and
+                stale-while-revalidate error fallback—nothing secret ships in the bundle.
+              </p>
+            </div>
+            <div class="highlight">
+              <h3>Accessible &amp; Motion-Aware UI</h3>
+              <p>
+                Built for WCAG 2.2 AA: keyboard-operable city combobox, screen-reader wind
+                descriptions, 200% zoom reflow, self-hosted typography, and automatic reduced-motion
+                icon stripping.
+              </p>
+            </div>
+            <div class="highlight">
+              <h3>Tested &amp; Automated</h3>
+              <p>
+                Written in Vue 3 (<code>&lt;script setup&gt;</code>) + TypeScript with WXT/Vite,
+                backed by 120+ Vitest unit &amp; component tests, ESLint, Prettier, typechecking,
+                and automated CI packaging.
+              </p>
+            </div>
+          </div>
+
+          <ul class="tag-list" aria-label="Technologies and standards">
+            <li>Chrome Manifest V3</li>
+            <li>Vue 3</li>
+            <li>TypeScript</li>
+            <li>WXT + Vite</li>
+            <li>Vitest</li>
+            <li>WCAG 2.2 AA</li>
+            <li>Open-Meteo API</li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>
+          <a href="../">&larr; More Simple Apps</a> · Weather data by
+          <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0) · Location data based on
+          <a href="https://www.geonames.org">GeoNames</a>
+        </span>
+        <span>
+          <a href="privacy.html">Privacy</a> ·
+          <a href="https://github.com/mromanoff/simple-apps/issues">Support</a> ·
+          <a href="mailto:zelcie@gmail.com">zelcie@gmail.com</a> · &copy; 2026 Michael Romanoff
+        </span>
+      </footer>
+    </div>
+  </body>
+</html>

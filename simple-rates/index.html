@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Rates — Currency Converter Chrome Extension</title>
+    <meta
+      name="description"
+      content="Convert 160+ currencies instantly with live rates, 7-day & 30-day trends, smart number parsing, offline caching, and right-click price conversion."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Simple Rates — Currency Converter" />
+    <meta
+      property="og:description"
+      content="Convert 160+ currencies instantly with live rates, smart number parsing, offline caching, and right-click price conversion."
+    />
+    <meta
+      property="og:image"
+      content="https://mromanoff.github.io/simple-apps/simple-rates/assets/marquee.png"
+    />
+    <meta property="og:url" content="https://mromanoff.github.io/simple-apps/simple-rates/" />
+    <link rel="icon" type="image/png" href="assets/icon-128.png" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body class="theme-rates">
+    <div class="wrap">
+      <header class="site-header">
+        <a class="brand" href="./">
+          <img src="assets/icon-128.png" alt="" width="40" height="40" />
+          <span>Simple Rates</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="../">&larr; All Apps</a>
+          <a href="#screenshots">Screenshots</a>
+          <a href="#how-to-use">How to Use</a>
+          <a href="#behind-the-build">Behind the Build</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="https://github.com/mromanoff/simple-apps/issues">Support</a>
+        </nav>
+      </header>
+
+      <main class="stack">
+        <section class="card hero">
+          <span class="badge">Chrome Extension · Manifest V3 · Free &amp; Private</span>
+          <div>
+            <h1>Live currency rates, in two seconds.</h1>
+            <p class="lead">
+              Simple Rates is a minimalist Chrome toolbar converter built for speed and privacy—160+
+              world currencies, 7-day &amp; 30-day trend sparklines, smart European/US number
+              parsing, and right-click price conversion without ads or tracking.
+            </p>
+          </div>
+
+          <div class="hero-banner">
+            <img
+              src="assets/marquee.png"
+              alt="Simple Rates Chrome extension showing Light Mode and Dark Mode currency conversion popups side by side"
+              width="1400"
+              height="560"
+            />
+          </div>
+
+          <div class="actions">
+            <!-- Once approved on Chrome Web Store, add the live Add to Chrome button here -->
+            <a class="button button--primary" href="privacy.html">Privacy Policy</a>
+            <a class="button" href="https://github.com/mromanoff/simple-apps/issues"
+              >Report an Issue</a
+            >
+            <a
+              class="button"
+              href="https://buymeacoffee.com/zelcie"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Buy me a coffee</a
+            >
+          </div>
+        </section>
+
+        <section id="screenshots" class="card">
+          <h2>Screenshots</h2>
+          <p>
+            Rich Emerald hero header, crisp circular country flags, automatic Light &amp; Dark mode,
+            and clean controls that stay out of your way. Click any image to view full size.
+          </p>
+
+          <div class="gallery">
+            <figure class="shot">
+              <a href="assets/screenshots/rates-dark.png" target="_blank" rel="noopener">
+                <img
+                  src="assets/screenshots/rates-dark.png"
+                  alt="Simple Rates Dark Mode popup converting 1,250.50 USD into EUR, GBP, JPY, and CAD with 7-day trend sparklines"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>Instant multi-currency glance:</strong> Live mid-market rates, 7-day &amp;
+                30-day mini trend sparklines, and 1-click copy on every row.
+              </figcaption>
+            </figure>
+
+            <figure class="shot">
+              <a href="assets/screenshots/rates-light.png" target="_blank" rel="noopener">
+                <img
+                  src="assets/screenshots/rates-light.png"
+                  alt="Simple Rates Light Mode popup showing right-click selection €49.99 converted with 30-day trends and Copied feedback"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>Light &amp; dark mode + right-click convert:</strong> Matches your browser
+                automatically and converts highlighted webpage prices on demand.
+              </figcaption>
+            </figure>
+
+            <figure class="shot">
+              <a href="assets/screenshots/rates-search.png" target="_blank" rel="noopener">
+                <img
+                  src="assets/screenshots/rates-search.png"
+                  alt="Simple Rates offline Add currency picker showing search across 160+ currencies with flags and checkmarks"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>Offline search across 160+ currencies:</strong> Search by ISO code, currency
+                name, or country and pin or unpin favorites in one click.
+              </figcaption>
+            </figure>
+
+            <figure class="shot">
+              <a href="assets/screenshots/rates-settings.png" target="_blank" rel="noopener">
+                <img
+                  src="assets/screenshots/rates-settings.png"
+                  alt="Simple Rates Settings sheet with Off, 7 days, and 30 days sparkline toggle, reset defaults, and privacy footer"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>Focused settings:</strong> Toggle trend sparklines (Off / 7 days / 30 days)
+                or reset defaults—100% on-device with zero tracking.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="how-to-use" class="card">
+          <h2>How to Use It</h2>
+          <div class="steps-grid">
+            <div class="step">
+              <span class="step-num" aria-hidden="true">1</span>
+              <h3>Click &amp; type immediately</h3>
+              <p>
+                Open Simple Rates from your Chrome toolbar. The amount auto-selects so you can type
+                or paste right away—whether formatted as <code>1,250.50</code> or
+                <code>1.250,50</code>.
+              </p>
+            </div>
+            <div class="step">
+              <span class="step-num" aria-hidden="true">2</span>
+              <h3>Copy, swap, or pin</h3>
+              <p>
+                Click any converted value to copy it, click a currency row to make it your base, or
+                click <strong>+ Add currency</strong> to pin any of 160+ world currencies.
+              </p>
+            </div>
+            <div class="step">
+              <span class="step-num" aria-hidden="true">3</span>
+              <h3>Right-click any price</h3>
+              <p>
+                Highlight a price like <code>€49.99</code> on any webpage, right-click, and choose
+                <strong>Convert in Simple Rates</strong>—no intrusive page overlays.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Private by Design</h2>
+          <p>
+            Simple Rates has no account, no analytics, no ads, and no tracking. It requests
+            <strong>zero website-reading permissions</strong> and never injects scripts into web
+            pages. Your pinned currencies, last amount, and cached rates stay strictly on your
+            device.
+          </p>
+          <p>
+            Read the full <a href="privacy.html">Privacy Policy</a> for complete details on local
+            storage and anonymous exchange-rate requests.
+          </p>
+        </section>
+
+        <section id="behind-the-build" class="card">
+          <h2>Behind the Build</h2>
+          <p>
+            Designed and engineered by <strong>Michael Romanoff</strong> to fix the recurring pain
+            points found in bloated currency extensions—permission creep, broken European number
+            parsing, slow popups, and cluttered screens. The source repository is private; happy to
+            share an architecture walkthrough via
+            <a href="mailto:zelcie@gmail.com">zelcie@gmail.com</a>.
+          </p>
+
+          <div class="highlights-grid">
+            <div class="highlight">
+              <h3>Minimal Manifest V3 Permissions</h3>
+              <p>
+                Uses only <code>storage</code> and <code>contextMenus</code> with zero
+                <code>host_permissions</code>—no access to read or modify your tabs or browsing
+                history.
+              </p>
+            </div>
+            <div class="highlight">
+              <h3>Resilient Dual-Source Rates</h3>
+              <p>
+                Fetches blended central-bank rates directly via open CORS with an automatic fallback
+                provider and 4-hour local caching so the popup works seamlessly offline.
+              </p>
+            </div>
+            <div class="highlight">
+              <h3>Locale-Smart Number Parser</h3>
+              <p>
+                Handles US, European, and Indonesian formats (<code>8.000.000</code>,
+                <code>1.250,50</code>, <code>€49.99</code>, <code>¥15,000</code>) and scales
+                cleanly up to compact trillions while always copying exact full digits.
+              </p>
+            </div>
+            <div class="highlight">
+              <h3>Exhaustively Verified</h3>
+              <p>
+                Built in Vue 3 (<code>&lt;script setup&gt;</code>) + TypeScript with WXT/Vite,
+                backed by 116 Vitest tests covering all 25,921 currency conversion pairs and network
+                failure recovery.
+              </p>
+            </div>
+          </div>
+
+          <ul class="tag-list" aria-label="Technologies and standards">
+            <li>Chrome Manifest V3</li>
+            <li>Vue 3</li>
+            <li>TypeScript</li>
+            <li>WXT + Vite</li>
+            <li>Vitest</li>
+            <li>Zero Host Permissions</li>
+            <li>Offline Cache</li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>
+          <a href="../">&larr; More Simple Apps</a> ·
+          <a href="https://romanoff.io" target="_blank" rel="noopener noreferrer">romanoff.io</a>
+        </span>
+        <span>
+          <a href="privacy.html">Privacy</a> ·
+          <a href="https://github.com/mromanoff/simple-apps/issues">Support</a> ·
+          <a href="https://buymeacoffee.com/zelcie" target="_blank" rel="noopener noreferrer"
+            >Buy me a coffee</a
+          >
+          · &copy; 2026 Michael Romanoff
+        </span>
+      </footer>
+    </div>
+  </body>
+</html>
