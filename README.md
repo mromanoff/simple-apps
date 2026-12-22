@@ -6,6 +6,7 @@ Public storefront, documentation, privacy policies, third-party license notices,
 - **Simple Weather:** [Overview](https://mromanoff.github.io/simple-apps/simple-weather/) · [Privacy Policy](https://mromanoff.github.io/simple-apps/simple-weather/privacy.html) · [License & Attributions](https://mromanoff.github.io/simple-apps/simple-weather/license.html)
 - **Simple Rates (Currency Converter):** [Overview](https://mromanoff.github.io/simple-apps/simple-rates/) · [Privacy Policy](https://mromanoff.github.io/simple-apps/simple-rates/privacy.html) · [License & Attributions](https://mromanoff.github.io/simple-apps/simple-rates/license.html)
 - **Simple Time (World Clock & Calendar):** [Overview](https://mromanoff.github.io/simple-apps/simple-time/) · [Privacy Policy](https://mromanoff.github.io/simple-apps/simple-time/privacy.html) · [License & Attributions](https://mromanoff.github.io/simple-apps/simple-time/license.html)
+- **Simple Metals (Precious Metals Spot Prices):** [Overview](https://mromanoff.github.io/simple-apps/simple-metals/) · [Privacy Policy](https://mromanoff.github.io/simple-apps/simple-metals/privacy.html) · [License & Attributions](https://mromanoff.github.io/simple-apps/simple-metals/license.html)
 
 ## Support & Bug Reports
 

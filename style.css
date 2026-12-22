@@ -51,6 +51,27 @@ body.theme-time {
   --glow-secondary: transparent;
 }
 
+body.theme-metals {
+  --bg: #110e07;
+  --bg-card: #19150d;
+  --bg-raised: #241e12;
+  --accent: #f5ce52;
+  --accent-strong: #eab932;
+  --link: #fde073;
+  --glow: rgb(234 185 50 / 24%);
+  --glow-secondary: transparent;
+}
+
+body.theme-metals .button--primary {
+  background: linear-gradient(145deg, #fbe078 0%, #eab932 50%, #c78f14 100%);
+  color: #1c1304;
+  font-weight: 600;
+}
+
+body.theme-metals .button--primary:hover {
+  filter: brightness(1.06);
+}
+
 *,
 *::before,
 *::after {
@@ -305,6 +326,18 @@ p:last-child {
 
 .button--indigo:hover {
   background: #4f46e5;
+}
+
+.button--gold {
+  background: linear-gradient(145deg, #fbe078 0%, #eab932 50%, #c78f14 100%);
+  border-color: transparent;
+  color: #1c1304;
+  font-weight: 600;
+}
+
+.button--gold:hover {
+  filter: brightness(1.06);
+  color: #1c1304;
 }
 
 /* Hub showcase cards */

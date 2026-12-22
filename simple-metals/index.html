@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Metals — Precious Metals Spot Prices Chrome Extension</title>
+    <meta
+      name="description"
+      content="Live gold, silver, platinum &amp; palladium spot prices with interactive charts, weight units (oz t / g / kg), and 32 currencies. No account, no tracking."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Simple Metals — Precious Metals Spot Prices" />
+    <meta
+      property="og:description"
+      content="Live gold, silver, platinum &amp; palladium spot prices with interactive charts, units, and currencies."
+    />
+    <meta
+      property="og:image"
+      content="https://mromanoff.github.io/simple-apps/simple-metals/assets/marquee.png"
+    />
+    <meta property="og:url" content="https://mromanoff.github.io/simple-apps/simple-metals/" />
+    <link rel="icon" type="image/png" href="assets/icon-128.png" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body class="theme-metals">
+    <div class="wrap">
+      <header class="site-header">
+        <a class="brand" href="./">
+          <img src="assets/icon-128.png" alt="" width="40" height="40" />
+          <span>Simple Metals</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="../">&larr; All Apps</a>
+          <a href="#screenshots">Screenshots</a>
+          <a href="#features">Features</a>
+          <a href="#behind-the-build">Behind the Build</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="license.html">License</a>
+          <a href="https://github.com/mromanoff/simple-apps/issues">Support</a>
+        </nav>
+      </header>
+
+      <main class="stack">
+        <section class="card hero">
+          <span class="badge">Chrome Extension · Manifest V3 · Free &amp; Private</span>
+          <div>
+            <h1>Precious metals spot prices, at a glance.</h1>
+            <p class="lead">
+              Simple Metals is a minimalist Chrome toolbar popup for checking live indicative spot
+              prices for Gold, Silver, Platinum, and Palladium—with 1-month sparklines, interactive
+              1W–1Y area charts, instant unit switching (<code>oz t / g / kg</code>), and 32 fiat
+              currencies. No account, no ads, and no tracking.
+            </p>
+          </div>
+
+          <div class="hero-banner">
+            <img
+              src="assets/marquee.png"
+              alt="Simple Metals Chrome extension showing Light Mode and Dark Mode precious metals spot price popups side by side"
+              width="1400"
+              height="560"
+            />
+          </div>
+
+          <div class="actions">
+            <!-- Once approved on Chrome Web Store, add the live Add to Chrome button here -->
+            <a class="button button--primary" href="privacy.html">Privacy Policy</a>
+            <a class="button" href="license.html">License &amp; Credits</a>
+            <a class="button" href="https://github.com/mromanoff/simple-apps/issues"
+              >Report an Issue</a
+            >
+            <a
+              class="button"
+              href="https://buymeacoffee.com/zelcie"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Buy me a coffee</a
+            >
+          </div>
+        </section>
+
+        <section id="screenshots" class="card">
+          <h2>Screenshots</h2>
+          <p>
+            24K bullion gold hero card (plus dynamic metallic themes for Silver, Platinum, and
+            Palladium), interactive SVG area charts, and automatic Light &amp; Dark mode. Click any
+            image to view full size.
+          </p>
+
+          <div class="gallery">
+            <figure class="shot">
+              <a href="assets/screenshots/metals-dark.png" target="_blank" rel="noopener">
+                <img
+                  src="assets/screenshots/metals-dark.png"
+                  alt="Simple Metals Dark Mode popup with 24K Bullion Gold hero card and Gold, Silver, Platinum, and Palladium rows with sparklines"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>Precious metals, at a glance:</strong> 24K bullion hero card, 1-month
+                sparklines, daily changes, and instant refresh.
+              </figcaption>
+            </figure>
+
+            <figure class="shot">
+              <a href="assets/screenshots/metals-light.png" target="_blank" rel="noopener">
+                <img
+                  src="assets/screenshots/metals-light.png"
+                  alt="Simple Metals Light Mode popup showing automatic Light & Dark mode with metallic badges for Au, Ag, Pt, and Pd"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>Light &amp; dark mode, automatic:</strong> Matches your browser theme with
+                dedicated metallic finishes for every featured metal.
+              </figcaption>
+            </figure>
+
+            <figure class="shot">
+              <a href="assets/screenshots/metals-detail.png" target="_blank" rel="noopener">
+                <img
+                  src="assets/screenshots/metals-detail.png"
+                  alt="Simple Metals interactive Gold price chart across 1W, 1M, 3M, YTD, and 1Y timeframes with high, low, and change stats"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>Interactive charts, 1W to 1Y:</strong> Scrub dates with pointer or arrow
+                keys and check period high, low, and percentage change.
+              </figcaption>
+            </figure>
+
+            <figure class="shot">
+              <a href="assets/screenshots/metals-settings.png" target="_blank" rel="noopener">
+                <img
+                  src="assets/screenshots/metals-settings.png"
+                  alt="Simple Metals Settings sheet with oz t, g, kg unit toggle, currency selector with flag, featured metal selector, Support & More, and privacy footer"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>Units &amp; currencies. Zero tracking:</strong> Switch between troy ounces,
+                grams, and kilograms across 32 fiat currencies.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="features" class="card">
+          <h2>Key Features</h2>
+          <div class="highlights-grid">
+            <div class="highlight">
+              <h3>Live Spot Prices for All 4 Metals</h3>
+              <p>
+                Track Gold (<code>XAU</code>), Silver (<code>XAG</code>), Platinum
+                (<code>XPT</code>), and Palladium (<code>XPD</code>) with 1-month sparklines, daily
+                changes, and cache-first instant loading.
+              </p>
+            </div>
+            <div class="highlight">
+              <h3>Interactive 1W–1Y Area Charts</h3>
+              <p>
+                Click any metal row to inspect historical daily trends across
+                <code>1W · 1M · 3M · YTD · 1Y</code> with pointer crosshair and keyboard arrow
+                scrubbing.
+              </p>
+            </div>
+            <div class="highlight">
+              <h3>Units &amp; 32 Fiat Currencies</h3>
+              <p>
+                Convert instantly between troy ounces (<code>oz t</code>), grams (<code>g</code>),
+                and kilograms (<code>kg</code>) across 32 major currencies with locally bundled
+                flags.
+              </p>
+            </div>
+            <div class="highlight">
+              <h3>Private &amp; Offline-Resilient</h3>
+              <p>
+                Requests only Chrome’s <code>storage</code> permission with zero host permissions.
+                Cached prices stay readable offline with a calm status indicator.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="behind-the-build" class="card">
+          <h2>Behind the Build</h2>
+          <p>
+            Designed and engineered by <strong>Michael Romanoff</strong> as part of the
+            <a href="../">Simple Apps</a> suite of minimalist Chrome extensions. The source
+            repository is private; happy to share an architecture walkthrough via
+            <a href="mailto:zelcie@gmail.com">zelcie@gmail.com</a>.
+          </p>
+
+          <ul class="tag-list" aria-label="Technologies and standards">
+            <li>Chrome Manifest V3</li>
+            <li>Vue 3</li>
+            <li>TypeScript</li>
+            <li>WXT + Vite</li>
+            <li>Vitest</li>
+            <li>Storage Permission Only</li>
+            <li>Zero Host Permissions</li>
+            <li>Offline Cache</li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>
+          <a href="../">&larr; More Simple Apps</a> ·
+          <a href="https://romanoff.io" target="_blank" rel="noopener noreferrer">romanoff.io</a>
+        </span>
+        <span>
+          <a href="privacy.html">Privacy</a> · <a href="license.html">License</a> ·
+          <a href="https://github.com/mromanoff/simple-apps/issues">Support</a> · &copy; 2026
+          Michael Romanoff
+        </span>
+      </footer>
+    </div>
+  </body>
+</html>
