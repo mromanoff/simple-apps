@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Time — World Clock &amp; Calendar Chrome Extension</title>
+    <meta
+      name="description"
+      content="World clock, timezone converter, and expandable mini calendar with automatic DST, persistent meeting scrubber, and public holidays."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Simple Time — World Clock &amp; Calendar" />
+    <meta
+      property="og:description"
+      content="World clock, timezone converter, and expandable mini calendar with automatic DST, meeting scrubber, and public holidays."
+    />
+    <meta property="og:url" content="https://mromanoff.github.io/simple-apps/simple-time/" />
+    <link rel="icon" type="image/png" href="assets/icon-128.png" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body class="theme-time">
+    <div class="wrap">
+      <header class="site-header">
+        <a class="brand" href="./">
+          <img src="assets/icon-128.png" alt="" width="40" height="40" />
+          <span>Simple Time</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="../">&larr; All Apps</a>
+          <a href="#features">Features</a>
+          <a href="#behind-the-build">Behind the Build</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="license.html">License</a>
+          <a href="https://github.com/mromanoff/simple-apps/issues">Support</a>
+        </nav>
+      </header>
+
+      <main class="stack">
+        <section class="card hero">
+          <span class="badge">Chrome Extension · Manifest V3 · Free &amp; Private</span>
+          <div>
+            <h1>World clocks &amp; meeting times, without DST surprises.</h1>
+            <p class="lead">
+              Simple Time is a minimalist Chrome toolbar world clock, meeting time-scrubber, and
+              expandable mini calendar with automatic worldwide Daylight Saving Time, small-town
+              city search, and public holiday indicators—no account, no ads, and no tracking.
+            </p>
+          </div>
+
+          <div class="actions">
+            <!-- Once approved on Chrome Web Store, add the live Add to Chrome button here -->
+            <a class="button button--primary" href="privacy.html">Privacy Policy</a>
+            <a class="button" href="license.html">License &amp; Credits</a>
+            <a class="button" href="https://github.com/mromanoff/simple-apps/issues"
+              >Report an Issue</a
+            >
+            <a
+              class="button"
+              href="https://buymeacoffee.com/zelcie"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Buy me a coffee</a
+            >
+          </div>
+        </section>
+
+        <section id="features" class="card">
+          <h2>Key Features</h2>
+          <div class="highlights-grid">
+            <div class="highlight">
+              <h3>Always-Accurate Automatic DST</h3>
+              <p>
+                Powered by Chrome’s native <code>Intl.DateTimeFormat</code> IANA timezone engine so
+                future dates and abolished DST transitions stay 100% accurate—even completely
+                offline.
+              </p>
+            </div>
+            <div class="highlight">
+              <h3>Expandable Mini Calendar &amp; Holidays</h3>
+              <p>
+                Click the date pill to jump ahead days or weeks, see public holiday dots for every
+                saved city’s country, and spot holiday pills directly on affected rows.
+              </p>
+            </div>
+            <div class="highlight">
+              <h3>Persistent Meeting Time Scrubber</h3>
+              <p>
+                Drag the time slider to check meeting times across zones. Your chosen date and time
+                stay remembered across popup reopens until you click <strong>Reset to Now</strong>.
+              </p>
+            </div>
+            <div class="highlight">
+              <h3>Synced Cities &amp; Small-Town Search</h3>
+              <p>
+                Search cities and small towns worldwide, reorder your list with direct drag-and-drop
+                or keyboard arrows, and sync seamlessly across your signed-in Chrome browsers.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="behind-the-build" class="card">
+          <h2>Behind the Build</h2>
+          <p>
+            Designed and engineered by <strong>Michael Romanoff</strong> as part of the
+            <a href="../">Simple Apps</a> suite of minimalist Chrome extensions. The source
+            repository is private; happy to share an architecture walkthrough via
+            <a href="mailto:zelcie@gmail.com">zelcie@gmail.com</a>.
+          </p>
+
+          <ul class="tag-list" aria-label="Technologies and standards">
+            <li>Chrome Manifest V3</li>
+            <li>Vue 3</li>
+            <li>TypeScript</li>
+            <li>WXT + Vite</li>
+            <li>Vitest</li>
+            <li>Storage Permission Only</li>
+            <li>Zero Host Permissions</li>
+            <li>Offline World Clock</li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>
+          <a href="../">&larr; More Simple Apps</a> ·
+          <a href="https://romanoff.io" target="_blank" rel="noopener noreferrer">romanoff.io</a>
+        </span>
+        <span>
+          <a href="privacy.html">Privacy</a> · <a href="license.html">License</a> ·
+          <a href="https://github.com/mromanoff/simple-apps/issues">Support</a> · &copy; 2026
+          Michael Romanoff
+        </span>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,11 +1,12 @@
 # Simple Apps — Chrome Extensions by Michael Romanoff
 
-Public showcase, documentation, privacy policies, and issue tracker for the **Simple Apps** Chrome extension family.
+Public storefront, documentation, privacy policies, third-party license notices, and unified issue tracker for the **Simple Apps** suite of minimalist Chrome extensions.
 
-- **Apps Hub:** https://mromanoff.github.io/simple-apps/
-- **Simple Rates (Currency Converter):** https://mromanoff.github.io/simple-apps/simple-rates/ · [Privacy Policy](https://mromanoff.github.io/simple-apps/simple-rates/privacy.html)
-- **Simple Weather:** https://mromanoff.github.io/simple-apps/simple-weather/ · [Privacy Policy](https://mromanoff.github.io/simple-apps/simple-weather/privacy.html)
+- **Extensions Hub:** https://mromanoff.github.io/simple-apps/
+- **Simple Weather:** [Overview](https://mromanoff.github.io/simple-apps/simple-weather/) · [Privacy Policy](https://mromanoff.github.io/simple-apps/simple-weather/privacy.html) · [License & Attributions](https://mromanoff.github.io/simple-apps/simple-weather/license.html)
+- **Simple Rates (Currency Converter):** [Overview](https://mromanoff.github.io/simple-apps/simple-rates/) · [Privacy Policy](https://mromanoff.github.io/simple-apps/simple-rates/privacy.html) · [License & Attributions](https://mromanoff.github.io/simple-apps/simple-rates/license.html)
+- **Simple Time (World Clock & Calendar):** [Overview](https://mromanoff.github.io/simple-apps/simple-time/) · [Privacy Policy](https://mromanoff.github.io/simple-apps/simple-time/privacy.html) · [License & Attributions](https://mromanoff.github.io/simple-apps/simple-time/license.html)
 
 ## Support & Bug Reports
 
-Have a question, bug report, or feature suggestion? [Open an issue](https://github.com/mromanoff/simple-apps/issues) or email `zelcie@gmail.com`.
+Have a question, bug report, or feature suggestion? [Open an issue](https://github.com/mromanoff/simple-apps/issues) (select the extension from the dropdown) or email `zelcie@gmail.com`.

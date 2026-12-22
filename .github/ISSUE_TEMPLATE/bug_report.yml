@@ -1,0 +1,50 @@
+name: Bug Report
+description: Report a bug in a Simple Apps Chrome extension
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: extension
+    attributes:
+      label: Extension
+      description: Which Simple Apps Chrome extension are you reporting an issue for?
+      options:
+        - Simple Weather
+        - Simple Rates
+        - Simple Time
+        - Simple Apps Website / Hub
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Extension Version
+      description: Found at the bottom of the extension's Settings sheet (e.g., 1.0.0)
+      placeholder: "1.0.0"
+    validations:
+      required: false
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser & OS
+      placeholder: "Chrome 132 on macOS 15"
+    validations:
+      required: false
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the issue and steps to reproduce it.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?
+    validations:
+      required: false
