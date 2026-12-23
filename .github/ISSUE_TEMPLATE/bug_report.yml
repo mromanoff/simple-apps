@@ -13,6 +13,7 @@ body:
         - Simple Rates
         - Simple Time
         - Simple Metals
+        - Simple IP
         - Simple Apps Website / Hub
     validations:
       required: true

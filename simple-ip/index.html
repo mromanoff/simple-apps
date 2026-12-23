@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple IP — IP &amp; Domain Inspector Chrome Extension</title>
+    <meta
+      name="description"
+      content="Inspect the server IP, ASN, org, and location of any active tab or highlighted IP. Opt-in Live IP capture, 1-click copy everywhere, zero iframes, no tracking."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Simple IP — IP &amp; Domain Inspector" />
+    <meta
+      property="og:description"
+      content="Inspect server IPs, ASN, org, and location in one click with optional Live IP capture and zero tracking."
+    />
+    <meta
+      property="og:image"
+      content="https://mromanoff.github.io/simple-apps/simple-ip/assets/marquee.png"
+    />
+    <meta property="og:url" content="https://mromanoff.github.io/simple-apps/simple-ip/" />
+    <link rel="icon" type="image/png" href="assets/icon-128.png" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body class="theme-ip">
+    <div class="wrap">
+      <header class="site-header">
+        <a class="brand" href="./">
+          <img src="assets/icon-128.png" alt="" width="40" height="40" />
+          <span>Simple IP</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="../">&larr; All Apps</a>
+          <a href="#screenshots">Screenshots</a>
+          <a href="#features">Features</a>
+          <a href="#behind-the-build">Behind the Build</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="license.html">License</a>
+          <a href="https://github.com/mromanoff/simple-apps/issues">Support</a>
+        </nav>
+      </header>
+
+      <main class="stack">
+        <section class="card hero">
+          <span class="badge">Chrome Extension · Manifest V3 · Free &amp; Private</span>
+          <div>
+            <h1>True connected server IPs, in one click.</h1>
+            <p class="lead">
+              Simple IP is a minimalist Chrome toolbar popup for inspecting the IPv4/IPv6 address,
+              ASN, organization, and location of any active tab or highlighted IP—with optional
+              <strong>Live IP Capture</strong> for local <code>/etc/hosts</code> overrides and real
+              CDN edges, 1-click copy everywhere, and zero tracking.
+            </p>
+          </div>
+
+          <div class="hero-banner">
+            <img
+              src="assets/marquee.png"
+              alt="Simple IP Chrome extension showing Light Mode and Dark Mode IP inspector popups side by side"
+              width="1400"
+              height="560"
+            />
+          </div>
+
+          <div class="actions">
+            <!-- Once approved on Chrome Web Store, add the live Add to Chrome button here -->
+            <a class="button button--primary" href="privacy.html">Privacy Policy</a>
+            <a class="button" href="license.html">License &amp; Credits</a>
+            <a class="button" href="https://github.com/mromanoff/simple-apps/issues"
+              >Report an Issue</a
+            >
+            <a
+              class="button"
+              href="https://buymeacoffee.com/zelcie"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Buy me a coffee</a
+            >
+          </div>
+        </section>
+
+        <section id="screenshots" class="card">
+          <h2>Screenshots</h2>
+          <p>
+            Deep Teal hero card, 1-click copy on every field, inline IPv4/IPv6 &amp; domain lookup,
+            and automatic Light &amp; Dark mode. Click any image to view full size.
+          </p>
+
+          <div class="gallery">
+            <figure class="shot">
+              <a href="assets/screenshots/ip-dark.png" target="_blank" rel="noopener">
+                <img
+                  src="assets/screenshots/ip-dark.png"
+                  alt="Simple IP Dark Mode popup inspecting github.com with Live badge, IPv4, US flag, ASN, Org, and My IP bar"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>True connected IP, in one click:</strong> See the active tab’s server IP,
+                country flag, ASN, Org, and timezone with 1-click copy everywhere.
+              </figcaption>
+            </figure>
+
+            <figure class="shot">
+              <a href="assets/screenshots/ip-light.png" target="_blank" rel="noopener">
+                <img
+                  src="assets/screenshots/ip-light.png"
+                  alt="Simple IP Light Mode popup showing automatic Light & Dark mode with brushed silver switch backdrop and collapsible Other DNS"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>Light &amp; dark mode, automatic:</strong> Matches your system theme with
+                custom daylight &amp; dark hardware backdrops and zero floating page overlays.
+              </figcaption>
+            </figure>
+
+            <figure class="shot">
+              <a href="assets/screenshots/ip-lookup.png" target="_blank" rel="noopener">
+                <img
+                  src="assets/screenshots/ip-lookup.png"
+                  alt="Simple IP inline IPv6 and domain lookup for ibm.com with copy checkmark confirmation and Other DNS pills"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>Inline IPv4, IPv6 &amp; domain lookup:</strong> Inspect any IP, pasted URL,
+                or right-clicked selection right inside the popup—no new tabs or iframes.
+              </figcaption>
+            </figure>
+
+            <figure class="shot">
+              <a href="assets/screenshots/ip-settings.png" target="_blank" rel="noopener">
+                <img
+                  src="assets/screenshots/ip-settings.png"
+                  alt="Simple IP Settings sheet with Show My Public IP and opt-in Live IP Capture toggles, Support & More, and privacy footer"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>
+                <strong>Opt-in Live IP. Zero tracking:</strong> Installs with zero upfront host
+                access; enable Live IP Capture anytime in one click.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="features" class="card">
+          <h2>Key Features</h2>
+          <div class="highlights-grid">
+            <div class="highlight">
+              <h3>Opt-In Live Connected IP</h3>
+              <p>
+                Installs with zero upfront host permissions. Turn on <strong>Live IP Capture</strong>
+                in one click to see the exact server IP Chrome connected to—respecting
+                <code>/etc/hosts</code>, custom DNS, and CDN edges—with automatic tab-close cleanup.
+              </p>
+            </div>
+            <div class="highlight">
+              <h3>1-Click Copy Everywhere</h3>
+              <p>
+                Copy the IPv4/IPv6 address, Location, ASN, Org/ISP, Hostname, Timezone, or your own
+                Public IP in one click with instant checkmark confirmation.
+              </p>
+            </div>
+            <div class="highlight">
+              <h3>Right-Click &amp; Inline Lookup</h3>
+              <p>
+                Highlight any IP on a webpage and choose <strong>Inspect IP in Simple IP</strong>,
+                or type/paste any IPv4, IPv6, or domain directly in the popup.
+              </p>
+            </div>
+            <div class="highlight">
+              <h3>Zero-Network Local Detection</h3>
+              <p>
+                Instantly classifies <code>127.0.0.1</code>, <code>::1</code>, RFC 1918 private LAN,
+                link-local, and CGNAT addresses locally without sending any external request.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="behind-the-build" class="card">
+          <h2>Behind the Build</h2>
+          <p>
+            Designed and engineered by <strong>Michael Romanoff</strong> as part of the
+            <a href="../">Simple Apps</a> suite of minimalist Chrome extensions. The source
+            repository is private; happy to share an architecture walkthrough via
+            <a href="mailto:zelcie@gmail.com">zelcie@gmail.com</a>.
+          </p>
+
+          <ul class="tag-list" aria-label="Technologies and standards">
+            <li>Chrome Manifest V3</li>
+            <li>Vue 3</li>
+            <li>TypeScript</li>
+            <li>WXT + Vite</li>
+            <li>Vitest</li>
+            <li>Optional Host Permissions</li>
+            <li>Zero Tracking</li>
+            <li>Offline Cache</li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>
+          <a href="../">&larr; More Simple Apps</a> ·
+          <a href="https://romanoff.io" target="_blank" rel="noopener noreferrer">romanoff.io</a>
+        </span>
+        <span>
+          <a href="privacy.html">Privacy</a> · <a href="license.html">License</a> ·
+          <a href="https://github.com/mromanoff/simple-apps/issues">Support</a> · &copy; 2026
+          Michael Romanoff
+        </span>
+      </footer>
+    </div>
+  </body>
+</html>
