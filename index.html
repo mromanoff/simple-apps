@@ -3,16 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
     <title>Simple Apps — Minimalist Chrome Extensions by Michael Romanoff</title>
     <meta
       name="description"
-      content="Fast, focused, privacy-first Chrome extensions by Michael Romanoff: Simple Weather, Simple Rates, Simple Time, Simple Metals, and Simple IP. No accounts, no ads, no tracking."
+      content="Fast, focused, privacy-first Chrome extensions by Michael Romanoff: Simple Rates, Simple Weather, Simple Time, Simple Metals, and Simple IP. No accounts, no ads, no tracking."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Simple Apps by Michael Romanoff" />
+    <meta property="og:title" content="Simple Apps — Minimalist Chrome Extensions" />
     <meta
       property="og:description"
-      content="Fast, focused, privacy-first Chrome extensions. No accounts, no ads, no tracking."
+      content="Five single-purpose, privacy-first Manifest V3 Chrome extensions crafted to one visual and engineering standard."
     />
     <meta property="og:url" content="https://mromanoff.github.io/simple-apps/" />
     <link rel="icon" type="image/png" href="simple-rates/assets/icon-128.png" />
@@ -22,12 +23,17 @@
     <div class="wrap">
       <header class="site-header">
         <a class="brand" href="./">
-          <span class="brand-mark" aria-hidden="true">S</span>
+          <span class="brand-mosaic" aria-hidden="true">
+            <span style="background: #0284c7"></span>
+            <span style="background: #059669"></span>
+            <span style="background: #4f46e5"></span>
+            <span style="background: #eab932"></span>
+          </span>
           <span>Simple Apps</span>
         </a>
         <nav class="nav" aria-label="Primary">
           <a href="#apps">Extensions</a>
-          <a href="https://github.com/mromanoff/simple-apps/issues">Support</a>
+          <a href="https://github.com/mromanoff/simple-apps/issues">Issues</a>
           <a href="https://buymeacoffee.com/zelcie" target="_blank" rel="noopener noreferrer"
             >Buy me a coffee</a
           >
@@ -35,24 +41,28 @@
         </nav>
       </header>
 
-      <main class="stack">
-        <section class="card hero">
-          <span class="badge">Chrome Extensions · Manifest V3 · Free &amp; Private</span>
-          <div>
-            <h1>Minimalist browser tools, built for speed and privacy.</h1>
-            <p class="lead">
-              Small, focused Chrome extensions crafted by <strong>Michael Romanoff</strong>. Every
-              tool is designed to do one everyday job cleanly—with no accounts, no ads, no
-              analytics, and minimal permissions.
-            </p>
-          </div>
+      <main>
+        <section class="hub-hero">
+          <h1>Minimalist Chrome extensions, built to one standard.</h1>
+          <p class="lead">
+            Five single-purpose Manifest V3 tools by <strong>Michael Romanoff</strong>. Each
+            extension pairs its own signature color and automatic light/dark layout with minimal
+            permissions, locally bundled assets, and zero tracking.
+          </p>
+          <ul class="suite-palette-bar" aria-label="Extension signature colors">
+            <li><span class="swatch-dot" style="background: #059669"></span>Rates #059669</li>
+            <li><span class="swatch-dot" style="background: #0284c7"></span>Weather #0284c7</li>
+            <li><span class="swatch-dot" style="background: #4f46e5"></span>Time #4f46e5</li>
+            <li><span class="swatch-dot" style="background: #eab932"></span>Metals #eab932</li>
+            <li><span class="swatch-dot" style="background: #0f766e"></span>IP #0f766e</li>
+          </ul>
         </section>
 
         <section id="apps" aria-label="Chrome extensions">
-          <div class="apps-grid">
+          <div class="apps-list">
             <!-- Simple Rates -->
-            <article class="app-card">
-              <a class="app-card-media" href="simple-rates/">
+            <article class="app-row">
+              <a class="app-row-media" href="simple-rates/">
                 <img
                   src="simple-rates/assets/promo-tile.png"
                   alt="Simple Rates Chrome extension promo banner"
@@ -60,47 +70,57 @@
                   height="280"
                 />
               </a>
-              <div class="app-card-body">
-                <div class="app-card-head">
-                  <img
-                    src="simple-rates/assets/icon-128.png"
-                    alt=""
-                    width="48"
-                    height="48"
-                  />
-                  <div>
-                    <h2>Simple Rates</h2>
-                    <p class="app-card-sub">Currency Converter · Productivity</p>
+              <div class="app-row-body">
+                <div class="app-row-top">
+                  <div class="app-row-identity">
+                    <img src="simple-rates/assets/icon-128.png" alt="" width="40" height="40" />
+                    <div>
+                      <div class="app-row-title-line">
+                        <h2><a href="simple-rates/">Simple Rates</a></h2>
+                        <span class="hex-chip">
+                          <span class="swatch-dot" style="background: #059669"></span>#059669
+                        </span>
+                      </div>
+                      <p class="app-row-sub">Currency Converter · Productivity</p>
+                    </div>
                   </div>
+                  <span class="status-pill">
+                    <span class="status-dot" style="background: #10b981"></span>Chrome Web Store
+                  </span>
                 </div>
-                <p>
-                  Convert 160+ currencies in one click with live mid-market rates, 7-day &amp;
-                  30-day trend sparklines, European/US smart number parsing, offline caching, and
-                  right-click price conversion.
+
+                <p class="app-row-desc">
+                  Convert 160+ currencies in one click with live mid-market rates, 7D/30D trend
+                  sparklines, European/US smart number parsing, offline caching, and right-click
+                  price conversion.
                 </p>
-                <ul class="tag-list" aria-label="Simple Rates highlights">
-                  <li>160+ currencies</li>
-                  <li>7D / 30D trends</li>
-                  <li>100% on-device</li>
-                </ul>
-                <div class="app-card-footer">
+
+                <p class="app-row-specs">
+                  161 currencies · storage + contextMenus · zero host perms · 360px
+                </p>
+
+                <div class="app-row-actions">
                   <a
-                    class="button button--emerald"
+                    class="button button--compact button--emerald"
                     href="https://chromewebstore.google.com/detail/hgobapnlnpffcafoncbimbnpcjgflcjo"
                     target="_blank"
                     rel="noopener noreferrer"
                     >Add to Chrome</a
                   >
-                  <a class="button" href="simple-rates/">Overview</a>
-                  <a class="button" href="simple-rates/privacy.html">Privacy</a>
-                  <a class="button" href="simple-rates/license.html">License</a>
+                  <div class="meta-links">
+                    <a href="simple-rates/">Overview</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="simple-rates/privacy.html">Privacy</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="simple-rates/license.html">License</a>
+                  </div>
                 </div>
               </div>
             </article>
 
             <!-- Simple Weather -->
-            <article class="app-card">
-              <a class="app-card-media" href="simple-weather/">
+            <article class="app-row">
+              <a class="app-row-media" href="simple-weather/">
                 <img
                   src="simple-weather/assets/promo-tile.png"
                   alt="Simple Weather Chrome extension promo banner"
@@ -108,47 +128,57 @@
                   height="280"
                 />
               </a>
-              <div class="app-card-body">
-                <div class="app-card-head">
-                  <img
-                    src="simple-weather/assets/icon-128.png"
-                    alt=""
-                    width="48"
-                    height="48"
-                  />
-                  <div>
-                    <h2>Simple Weather</h2>
-                    <p class="app-card-sub">Live Weather Glance · News &amp; Weather</p>
+              <div class="app-row-body">
+                <div class="app-row-top">
+                  <div class="app-row-identity">
+                    <img src="simple-weather/assets/icon-128.png" alt="" width="40" height="40" />
+                    <div>
+                      <div class="app-row-title-line">
+                        <h2><a href="simple-weather/">Simple Weather</a></h2>
+                        <span class="hex-chip">
+                          <span class="swatch-dot" style="background: #0284c7"></span>#0284c7
+                        </span>
+                      </div>
+                      <p class="app-row-sub">Live Weather Glance · News &amp; Weather</p>
+                    </div>
                   </div>
+                  <span class="status-pill">
+                    <span class="status-dot" style="background: #10b981"></span>Chrome Web Store
+                  </span>
                 </div>
-                <p>
+
+                <p class="app-row-desc">
                   Check current weather for your city in two seconds—temperature, conditions, wind,
                   humidity, pressure, and daylight—with atmospheric day &amp; night themes and
-                  optional on-demand location lookup.
+                  on-demand location lookup.
                 </p>
-                <ul class="tag-list" aria-label="Simple Weather highlights">
-                  <li>Day &amp; night skies</li>
-                  <li>°C / °F synced</li>
-                  <li>Zero tracking</li>
-                </ul>
-                <div class="app-card-footer">
+
+                <p class="app-row-specs">
+                  Open-Meteo CORS · storage + on-demand geo · WCAG 2.2 AA
+                </p>
+
+                <div class="app-row-actions">
                   <a
-                    class="button button--blue"
+                    class="button button--compact button--blue"
                     href="https://chromewebstore.google.com/detail/simple-weather/khbkgchpkbiecdafoacnkbdomjfgekdo"
                     target="_blank"
                     rel="noopener noreferrer"
                     >Add to Chrome</a
                   >
-                  <a class="button" href="simple-weather/">Overview</a>
-                  <a class="button" href="simple-weather/privacy.html">Privacy</a>
-                  <a class="button" href="simple-weather/license.html">License</a>
+                  <div class="meta-links">
+                    <a href="simple-weather/">Overview</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="simple-weather/privacy.html">Privacy</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="simple-weather/license.html">License</a>
+                  </div>
                 </div>
               </div>
             </article>
 
             <!-- Simple Time -->
-            <article class="app-card">
-              <a class="app-card-media" href="simple-time/">
+            <article class="app-row">
+              <a class="app-row-media" href="simple-time/">
                 <img
                   src="simple-time/assets/promo-tile.png"
                   alt="Simple Time Chrome extension promo banner"
@@ -156,40 +186,51 @@
                   height="280"
                 />
               </a>
-              <div class="app-card-body">
-                <div class="app-card-head">
-                  <img
-                    src="simple-time/assets/icon-128.png"
-                    alt=""
-                    width="48"
-                    height="48"
-                  />
-                  <div>
-                    <h2>Simple Time</h2>
-                    <p class="app-card-sub">World Clock &amp; Calendar · Productivity</p>
+              <div class="app-row-body">
+                <div class="app-row-top">
+                  <div class="app-row-identity">
+                    <img src="simple-time/assets/icon-128.png" alt="" width="40" height="40" />
+                    <div>
+                      <div class="app-row-title-line">
+                        <h2><a href="simple-time/">Simple Time</a></h2>
+                        <span class="hex-chip">
+                          <span class="swatch-dot" style="background: #4f46e5"></span>#4f46e5
+                        </span>
+                      </div>
+                      <p class="app-row-sub">World Clock &amp; Calendar · Productivity</p>
+                    </div>
                   </div>
+                  <span class="status-pill">
+                    <span class="status-dot" style="background: #4f46e5"></span>In review
+                  </span>
                 </div>
-                <p>
+
+                <p class="app-row-desc">
                   Check live world clocks, scrub meeting times across timezones with automatic
-                  future DST, expand a mini month calendar with public holidays, and sync cities
-                  across Chrome.
+                  future IANA DST, expand a mini month calendar with public holidays, and sync
+                  cities across Chrome.
                 </p>
-                <ul class="tag-list" aria-label="Simple Time highlights">
-                  <li>Automatic DST</li>
-                  <li>Meeting scrubber</li>
-                  <li>Public holidays</li>
-                </ul>
-                <div class="app-card-footer">
-                  <a class="button button--indigo" href="simple-time/">Overview</a>
-                  <a class="button" href="simple-time/privacy.html">Privacy</a>
-                  <a class="button" href="simple-time/license.html">License</a>
+
+                <p class="app-row-specs">
+                  Intl.DateTimeFormat · storage only · offline DST · 380px popup
+                </p>
+
+                <div class="app-row-actions">
+                  <a class="button button--compact button--indigo" href="simple-time/"
+                    >Explore Overview &rarr;</a
+                  >
+                  <div class="meta-links">
+                    <a href="simple-time/privacy.html">Privacy</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="simple-time/license.html">License</a>
+                  </div>
                 </div>
               </div>
             </article>
 
             <!-- Simple Metals -->
-            <article class="app-card">
-              <a class="app-card-media" href="simple-metals/">
+            <article class="app-row">
+              <a class="app-row-media" href="simple-metals/">
                 <img
                   src="simple-metals/assets/promo-tile.png"
                   alt="Simple Metals Chrome extension promo banner"
@@ -197,40 +238,51 @@
                   height="280"
                 />
               </a>
-              <div class="app-card-body">
-                <div class="app-card-head">
-                  <img
-                    src="simple-metals/assets/icon-128.png"
-                    alt=""
-                    width="48"
-                    height="48"
-                  />
-                  <div>
-                    <h2>Simple Metals</h2>
-                    <p class="app-card-sub">Precious Metals Spot Prices · Productivity</p>
+              <div class="app-row-body">
+                <div class="app-row-top">
+                  <div class="app-row-identity">
+                    <img src="simple-metals/assets/icon-128.png" alt="" width="40" height="40" />
+                    <div>
+                      <div class="app-row-title-line">
+                        <h2><a href="simple-metals/">Simple Metals</a></h2>
+                        <span class="hex-chip">
+                          <span class="swatch-dot" style="background: #eab932"></span>#eab932
+                        </span>
+                      </div>
+                      <p class="app-row-sub">Precious Metals Spot Prices · Productivity</p>
+                    </div>
                   </div>
+                  <span class="status-pill">
+                    <span class="status-dot" style="background: #eab932"></span>In review
+                  </span>
                 </div>
-                <p>
+
+                <p class="app-row-desc">
                   Check live indicative spot prices for Gold, Silver, Platinum, and Palladium with
                   1-month sparklines, interactive 1W–1Y area charts, oz t / g / kg unit switching,
                   and 32 fiat currencies.
                 </p>
-                <ul class="tag-list" aria-label="Simple Metals highlights">
-                  <li>Gold · Silver · PGMs</li>
-                  <li>1W–1Y charts</li>
-                  <li>oz t / g / kg</li>
-                </ul>
-                <div class="app-card-footer">
-                  <a class="button button--gold" href="simple-metals/">Overview</a>
-                  <a class="button" href="simple-metals/privacy.html">Privacy</a>
-                  <a class="button" href="simple-metals/license.html">License</a>
+
+                <p class="app-row-specs">
+                  4 metals + 32 FX · storage only · zero host perms · 360px
+                </p>
+
+                <div class="app-row-actions">
+                  <a class="button button--compact button--gold" href="simple-metals/"
+                    >Explore Overview &rarr;</a
+                  >
+                  <div class="meta-links">
+                    <a href="simple-metals/privacy.html">Privacy</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="simple-metals/license.html">License</a>
+                  </div>
                 </div>
               </div>
             </article>
 
             <!-- Simple IP -->
-            <article class="app-card">
-              <a class="app-card-media" href="simple-ip/">
+            <article class="app-row">
+              <a class="app-row-media" href="simple-ip/">
                 <img
                   src="simple-ip/assets/promo-tile.png"
                   alt="Simple IP Chrome extension promo banner"
@@ -238,66 +290,55 @@
                   height="280"
                 />
               </a>
-              <div class="app-card-body">
-                <div class="app-card-head">
-                  <img
-                    src="simple-ip/assets/icon-128.png"
-                    alt=""
-                    width="48"
-                    height="48"
-                  />
-                  <div>
-                    <h2>Simple IP</h2>
-                    <p class="app-card-sub">IP &amp; Domain Inspector · Developer Tools</p>
+              <div class="app-row-body">
+                <div class="app-row-top">
+                  <div class="app-row-identity">
+                    <img src="simple-ip/assets/icon-128.png" alt="" width="40" height="40" />
+                    <div>
+                      <div class="app-row-title-line">
+                        <h2><a href="simple-ip/">Simple IP</a></h2>
+                        <span class="hex-chip">
+                          <span class="swatch-dot" style="background: #0f766e"></span>#0f766e
+                        </span>
+                      </div>
+                      <p class="app-row-sub">IP &amp; Domain Inspector · Developer Tools</p>
+                    </div>
                   </div>
+                  <span class="status-pill">
+                    <span class="status-dot" style="background: #0f766e"></span>In review
+                  </span>
                 </div>
-                <p>
+
+                <p class="app-row-desc">
                   Inspect the server IP, ASN, org, and location of any active tab or highlighted IP
                   with opt-in Live IP capture, 1-click copy everywhere, inline IPv4/IPv6 lookup, and
                   zero tracking.
                 </p>
-                <ul class="tag-list" aria-label="Simple IP highlights">
-                  <li>Opt-in Live IP</li>
-                  <li>1-click copy</li>
-                  <li>IPv4 &amp; IPv6</li>
-                </ul>
-                <div class="app-card-footer">
-                  <a class="button button--teal" href="simple-ip/">Overview</a>
-                  <a class="button" href="simple-ip/privacy.html">Privacy</a>
-                  <a class="button" href="simple-ip/license.html">License</a>
+
+                <p class="app-row-specs">
+                  opt-in Live IP · 1-click copy · IPv4 &amp; IPv6 · zero iframes
+                </p>
+
+                <div class="app-row-actions">
+                  <a class="button button--compact button--teal" href="simple-ip/"
+                    >Explore Overview &rarr;</a
+                  >
+                  <div class="meta-links">
+                    <a href="simple-ip/privacy.html">Privacy</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="simple-ip/license.html">License</a>
+                  </div>
                 </div>
               </div>
             </article>
           </div>
         </section>
 
-        <section class="card">
-          <h2>Built on Three Principles</h2>
-          <div class="steps-grid">
-            <div class="step">
-              <h3>Instant &amp; Lightweight</h3>
-              <p>
-                Local caching, zero remote scripts, and bundled assets ensure every popup opens
-                immediately and keeps working smoothly.
-              </p>
-            </div>
-            <div class="step">
-              <h3>Minimal Permissions</h3>
-              <p>
-                No broad website-reading access, no injected page overlays, and no hidden background
-                data collection.
-              </p>
-            </div>
-            <div class="step">
-              <h3>Independent &amp; Free</h3>
-              <p>
-                Free to use without accounts or ads. If these tools save you time, you can
-                <a href="https://buymeacoffee.com/zelcie" target="_blank" rel="noopener noreferrer"
-                  >buy me a coffee</a
-                >.
-              </p>
-            </div>
-          </div>
+        <section class="colophon-bar" aria-label="Shared engineering standards">
+          <span class="colophon-label">Shared Engineering Bar</span>
+          <span class="colophon-specs"
+            >Manifest V3 · Vue 3 + TypeScript + WXT · Local assets only · Zero telemetry</span
+          >
         </section>
       </main>
 
