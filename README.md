@@ -1,5 +1,7 @@
 # Simple Apps — Chrome Extensions by Michael Romanoff
 
+[![The five Simple Apps extensions side by side, each popup under its icon: Simple Rates, Simple Time, Simple Weather, Simple Metals and Simple IP](assets/simple-apps.jpg)](https://mromanoff.github.io/simple-apps/)
+
 Public storefront, documentation, privacy policies, third-party license notices, and unified issue tracker for the **Simple Apps** suite of minimalist Chrome extensions.
 
 - **Extensions Hub:** https://mromanoff.github.io/simple-apps/
